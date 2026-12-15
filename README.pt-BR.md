@@ -12,9 +12,9 @@ Uma etiqueta para a próxima viagem, um sofá em miniatura para a mesa de inform
 
 - **[Impressão 3D](3d-print/README.pt-BR.md)** — Sofás, suportes para celular, etiquetas de bagagem e muito mais · arquivos 3MF. [Uma cor](3d-print/README.pt-BR.md#single-color) · [Duas cores](3d-print/README.pt-BR.md#two-color)
 - **[Gravação a laser](gravur/README.pt-BR.md)** — Chaveiros, porta-copos e outras peças gravadas · projetos do LightBurn.
-- **[Arquivos CAD](cad/)** — Arquivos de projeto para Fusion 360 e SolidCraft.
-- **[Modelos e artes](vorlagen/)** — Artes, modelos de etiquetas e outros arquivos-fonte.
-- **[Arquivos úteis para a oficina](n%C3%BCtzliches/)** — Gabaritos para gravação e arquivos auxiliares. Não execute o código G incluído em outra máquina sem verificar a compatibilidade.
+- **[Arquivos CAD](cad/README.pt-BR.md)** — Arquivos de projeto para Fusion 360 e SolidCraft.
+- **[Modelos e artes](vorlagen/README.pt-BR.md)** — Artes, modelos de etiquetas e outros arquivos-fonte.
+- **[Arquivos úteis para a oficina](n%C3%BCtzliches/README.pt-BR.md)** — Gabaritos para gravação e arquivos auxiliares. Não execute o código G incluído em outra máquina sem verificar a compatibilidade.
 
 **Documentação pendente** indica projetos que já estão no catálogo, com as informações que faltam sinalizadas no próprio projeto.
 

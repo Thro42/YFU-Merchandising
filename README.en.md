@@ -12,9 +12,9 @@ A luggage tag for your next trip, a miniature sofa for the info table, or an eng
 
 - **[3D printing](3d-print/README.en.md)** — Sofas, phone stands, luggage tags and more · 3MF files. [Single-color](3d-print/README.en.md#single-color) · [Two-color](3d-print/README.en.md#two-color)
 - **[Laser engraving](gravur/README.en.md)** — Keyrings, coasters and other engraved blanks · LightBurn projects.
-- **[CAD sources](cad/)** — Design files for Fusion 360 and SolidCraft.
-- **[Templates & artwork](vorlagen/)** — Graphics, label templates and other source files.
-- **[Workshop utilities](n%C3%BCtzliches/)** — Engraving jigs and utility files. Do not run the included G-code on another machine without checking compatibility.
+- **[CAD sources](cad/README.en.md)** — Design files for Fusion 360 and SolidCraft.
+- **[Templates & artwork](vorlagen/README.en.md)** — Graphics, label templates and other source files.
+- **[Workshop utilities](n%C3%BCtzliches/README.en.md)** — Engraving jigs and utility files. Do not run the included G-code on another machine without checking compatibility.
 
 **Documentation pending** means that an entry is already in the catalog, with missing details marked on the project.
 

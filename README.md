@@ -12,9 +12,9 @@ Ein Kofferanhänger für die nächste Reise, ein Mini-Sofa für den Infotisch od
 
 - **[3D-Druck](3d-print/README.md)** — Sofas, Handy-Ständer, Kofferanhänger und mehr · 3MF-Dateien. [Einfarbig](3d-print/README.md#single-color) · [Zweifarbig](3d-print/README.md#two-color)
 - **[Lasergravur](gravur/README.md)** — Anhänger, Untersetzer und weitere gravierte Rohlinge · LightBurn-Projekte.
-- **[CAD-Quellen](cad/)** — Konstruktionsdateien für Fusion 360 und SolidCraft.
-- **[Vorlagen & Motive](vorlagen/)** — Grafiken, Beschriftungsvorlagen und weitere Quelldateien.
-- **[Hilfsmittel für die Werkstatt](n%C3%BCtzliches/)** — Gravurplatten und Hilfsdateien. Vorhandenen G-Code nicht ungeprüft auf anderen Maschinen ausführen.
+- **[CAD-Quellen](cad/README.md)** — Konstruktionsdateien für Fusion 360 und SolidCraft.
+- **[Vorlagen & Motive](vorlagen/README.md)** — Grafiken, Beschriftungsvorlagen und weitere Quelldateien.
+- **[Hilfsmittel für die Werkstatt](n%C3%BCtzliches/README.md)** — Gravurplatten und Hilfsdateien. Vorhandenen G-Code nicht ungeprüft auf anderen Maschinen ausführen.
 
 Einträge mit **Dokumentation offen** sind bereits im Katalog; fehlende Angaben sind direkt am Projekt markiert.
 
