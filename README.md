@@ -1,25 +1,29 @@
 # YFU-Merchandising
 
-## Disclaimer
-Dieses Repository ist ein privates Fanprojekt und steht in keiner offiziellen Verbindung zu Youth For Understanding (YFU). Ich bin weder Mitarbeiter noch offizieller Vertreter von YFU und handle nicht im Namen der Organisation.
+Deutsch · [English](README.en.md) · [Português (Brasil)](README.pt-BR.md)
 
-Die bereitgestellten DIY-Dateien dienen ausschließlich der privaten Erstellung von Fan- und Merchandising-Artikeln. Alle Marken, Logos und Namensrechte verbleiben bei ihren jeweiligen Eigentümern.
+**3D-Druck, Lasergravur und Vorlagen zum Selbermachen**
 
-Links zu Produkten, Materialien oder Druckdienstleistern sind unverbindliche Empfehlungen. Es handelt sich nicht um Affiliate-Links – ich erhalte keinerlei Provision oder Vergütung.
+<img src="image/catalog/cover.jpg" alt="Gedrucktes YFU-Sofa, violett leuchtende Logolampe und gravierter Holzanhänger" width="960">
 
-## Das Repository
-In diesem Repository möchte ich alle meine YFU-Merchandising Aktivitäten sammeln die ich im Laufe der Jahre gemacht habe. Angefangen hat es während Corona mit ein paar 3D gedruckten Teilen. Das hat sich dann entwickelt und nach und nach sin andere dinge hinzugekommen. So sind irgendwann Aufkleber hinzugekommen. Inzwischen habe ich auch einen Laser-Gravierer so das auch hier Objekte entstanden sind.
-Hier möchte ich die Projekte vorstellen und andere inspirieren YFU  Merchandisingobjekte bereitzustellen. Schaut doch mal ob ihr für das nachte Treffen etwas findet was ihr selber herstellen könnt. 
+Ein Kofferanhänger für die nächste Reise, ein Mini-Sofa für den Infotisch oder ein gravierter Schlüsselanhänger: Hier sammle ich DIY-Projekte rund um Youth For Understanding (YFU). Die Sammlung begann während der Pandemie mit ein paar 3D-Drucken. Später kamen Aufkleber und Lasergravuren dazu. Vielleicht ist etwas für euer nächstes Treffen dabei.
 
-<img src="image/sammlung.jpg" style="width:800px;">
+## Was möchtest du machen?
 
-Ich habe die Objekte der jeweiligen Technik zu geordnet. Ich habe immer alle nötigen dateien verknüpft, so könnt ihr sie selber nachbauen.
+- **[3D-Druck](3d-print/README.md)** — Sofas, Handy-Ständer, Kofferanhänger und mehr · 3MF-Dateien. [Einfarbig](3d-print/README.md#single-color) · [Zweifarbig](3d-print/README.md#two-color)
+- **[Lasergravur](gravur/README.md)** — Anhänger, Untersetzer und weitere gravierte Rohlinge · LightBurn-Projekte.
+- **[CAD-Quellen](cad/)** — Konstruktionsdateien für Fusion 360 und SolidCraft.
+- **[Vorlagen & Motive](vorlagen/)** — Grafiken, Beschriftungsvorlagen und weitere Quelldateien.
+- **[Hilfsmittel für die Werkstatt](n%C3%BCtzliches/)** — Gravurplatten und Hilfsdateien. Vorhandenen G-Code nicht ungeprüft auf anderen Maschinen ausführen.
 
-## 3D-Druck
-[hier](3d-print) findet ihr verschiden 3d-Druck Projekte. 
+Einträge mit **Dokumentation offen** sind bereits im Katalog; fehlende Angaben sind direkt am Projekt markiert.
 
-## Laser Gravur
-[hier](gravur) findet ihr verschiden Laser Gravur Projekte. 
+## Hinter den Projekten
 
-## CAD Dateien
-Bis vor kurtzem habe ich noch "Fusion 360" für das entwerfen der Objekte genutzt. Inzwischen nutze ich das freie [SolidCraft](https://solidcraft.io/). Mein "Fusion 360" Objekte habe ich mittels Script konvertiert, aber ich werde einige der Objekte in SolidCraft nachbauen weil die Konvertierung mir nicht immer gefällt. Alle CAD Sourcen findet ihrt im Ordner [cad](cad).
+Ich habe viele der Entwürfe ursprünglich in Fusion 360 erstellt und arbeite inzwischen mit [SolidCraft](https://solidcraft.io/). Einige CAD-Dateien wurden konvertiert; nicht jede Konvertierung bildet den ursprünglichen Entwurf vollständig ab. [Foto aus der Sammlung](image/sammlung.jpg).
+
+## Hinweis zum Fanprojekt
+
+Dies ist ein **privates, inoffizielles Fanprojekt**. Ich bin weder Mitarbeiter noch offizieller Vertreter von Youth For Understanding (YFU) und handle nicht im Namen der Organisation.
+
+Die Dateien sind für die private Herstellung von Fan- und Merchandising-Artikeln gedacht. Marken, Logos und Namensrechte bleiben bei den jeweiligen Rechteinhabern. Links zu Produkten, Materialien und Dienstleistern sind unverbindliche Empfehlungen, keine Affiliate-Links; ich erhalte dafür keine Vergütung.

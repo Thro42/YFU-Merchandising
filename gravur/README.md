@@ -1,63 +1,171 @@
-# Laser-Gravuren
+# Lasergravur
 
-Die Laser-Gravuren sind ansich einfach umzusetzen. Ich nutze verschidenen Rohlinge aus Holtz und Metall und graviere überwiegend Logo's.
+[Startseite](../README.md) · Deutsch · [English](README.en.md) · [Português (Brasil)](README.pt-BR.md)
 
-## Holtz Schlüsselanhänger
+Holzanhänger, Untersetzer und kleine Alltagsgegenstände mit YFU-Motiven. Einige Projekte nutzen fertige Rohlinge; verfügbare Gravurdateien sind beim jeweiligen Objekt verlinkt.
 
-<img title="" src="..\image\Schluesser-anhaenger-35.jpg" alt="" style="height:300px;" width="414">
+<a name="overview"></a>
 
-Diese 35mm Durchmesser anhänger habe ich mit verschidenen Motiven graviert. Sie gibt es, z.B. bei Amazon im 100er Pack
+## Projektübersicht
 
-[Anhänger Holtz 35mm](https://www.amazon.de/dp/B0BB74WB25?ref=ppx_yo2ov_dt_b_fed_asin_title)
+<a name="documented"></a>
 
-Ich habe sie jeweils von beiden Seiten graviert. Wobei ich die Seiten unterschiedlich gestalte. 
+### Beschriebene Projekte
 
-## Schlüsselanhänger 40mm
+[Holz-Schlüsselanhänger · 35 mm](#wood-keyrings-35) · [Holz-Schlüsselanhänger · 40 mm](#wood-keyrings-40) · [Ohrringe](#earrings)\
+[Aluminium-Flaschenöffner](#aluminum-bottle-opener) · [Handfächer](#folding-fan) · [Schiefer-Untersetzer](#slate-coaster)\
+[Korkuntersetzer](#cork-coaster)
 
-Die Schlüsselanhänger 40mm sind deutlich Dicker als die 35mm variante. 
+<a name="pending"></a>
 
-<img src="..\image\Schluesselanhaenger40v2.jpg" style="height:300px;">
+### Platzhalter
 
-Ansonsten gestallte ich sie ähnlich wie die 35mm. Das heißt, auf einer Seite das YFU Logo und die andere Seite variiert.
+Zu diesen Objekten gibt es schon Fotos oder Projektdateien. Die Anleitung fehlt noch.
 
-## Aluminiumanhänger
+[Aluminium-Anhänger](#aluminum-pendants) · [USB-Stick](#usb-drive) · [Geschenkanhänger](#gift-tag)\
+[Gravierter Kofferanhänger](#engraved-luggage-tag) · [Gravierte LEGO®-Steine](#engraved-bricks) · [Gravierter Einkaufswagenöffner](#engraved-cart-release)
 
-## Ohrringe
+## Vor dem Start
 
-Die Ohrringe bestehen aus 20mm runden Aluminiumblechen mit Loch, zwei runden Ösen und einem Ohrring-Konverter oder Ohrclips. Natürlich können auch Ohrring Haken genutzt werden.
+Dateien mit **.lbrn2** sind LightBurn-Projekte. Prüfe Motivgröße, Positionierung und die Einstellungen für dein Gerät. Graviere nur Materialien, die für deinen Laser geeignet sind, und teste zuerst auf einem Reststück. Beachte die Schutz-, Absaug- und Aufsichtshinweise deines Geräts.
 
-<img src="..\image\Ohrringe.jpg" style="height:300px;">
+## Projekte im Detail
 
+<a name="wood-keyrings-35"></a>
+<a name="holtz-schlüsselanhänger"></a>
 
+### Holz-Schlüsselanhänger · 35 mm
 
-Ohrring-Konverter: https://www.amazon.de/dp/B0BMV1DXK1?th=1
-Ohrclips: https://www.amazon.de/dp/B0BZCK19H6?th=1
-Ohrring Haken: https://www.amazon.de/dp/B09FSR65S3
+<a href="../image/Schluesser-anhaenger-35.jpg"><img src="../image/catalog/wood-keyrings-35.jpg" alt="Runde Holzanhänger mit Logo, Schriftzug und QR-Code" width="380"></a>
 
-## Aluminium-Flaschenöffner
+Runde Holzrohlinge, beidseitig graviert. Logo, Schriftzug und QR-Motiv lassen sich unterschiedlich kombinieren. Falls du das QR-Motiv verwendest, prüfe vor dem Gravieren das Ziel und teste die Lesbarkeit auf dem Rohling.
 
-Die Aluminium-Flaschenöffner habe ich als Rohlinge von AliExpess
-https://de.aliexpress.com/item/1005006533602424.html
-wo sie für ~30cent/Stück zu bekommen sind. 
+**Dateien & Vorlagen:** [Logo](Holtzanhaeger-Einfach-Logo.lbrn2) · [Schriftzug](Holtzanhaeger-Einfach-Schrift.lbrn2) · [QR-Motiv](Holtzanhaeger-Einfach-QR.lbrn2)
 
-<img src="..\image\ALU-Flaschenöffner.jpg" style="height:300px;">
+**Material & Zubehör:** [Rohlinge, 35 mm](https://www.amazon.de/dp/B0BB74WB25)
 
-## Fächer
+<a name="wood-keyrings-40"></a>
+<a name="schlüsselanhänger-40mm"></a>
 
-2026 war ein heißer Sommer und da lag es nahe, diese Fächer anzuschaffen. Mann bekommt sie bei AliExpess für ~1EUR/Stück.
-https://de.aliexpress.com/item/1005008761447835.html
-<img src="..\image\faecher.jpg" style="height:300px;">
+### Holz-Schlüsselanhänger · 40 mm
 
+<a href="../image/Schluesselanhaenger40v2.jpg"><img src="../image/catalog/wood-keyrings-40.jpg" alt="Runder Holz-Schlüsselanhänger mit hellem YFU-Schriftzug" width="380"></a>
 
-## Schiefer-Untersetzer
+Die 40-mm-Rohlinge sind dicker als die kleineren Anhänger. Bei meinem Beispiel steht auf einer Seite das YFU-Logo; die Rückseite lässt sich individuell gestalten. Die Motive der 35-mm-Variante sind ein Ausgangspunkt. Prüfe Größe und Ausrichtung für den größeren Rohling.
 
-Die Schiefer-Untersetzer sind zwar nicht in Royal Purple aber machen trotzdem was her. Ich habe sie fü ~1,5EUR bei Amazon gefunden. https://www.amazon.de/dp/B0943ZN7SN?th=1 . Aber vileicht findet man sie auch noch günstiger, wenn man eine grössere Stückzahl nimmt.
-<img src="..\image\SchieferUntersetzer.jpg" style="height:300px;">
+**Dateien & Vorlagen:** [Motive der 35-mm-Variante](#wood-keyrings-35)
 
-## Korkuntersetzer 
+<a name="earrings"></a>
 
-Auch die Korkuntersetzer sind nicht farbig, aber sie sind Preiswert (~0.34Cent) und leicht herzustellen.
+### Ohrringe
 
-<img src="..\image\KorkUntersetzer.jpg" style="height:300px;">
+<a href="../image/Ohrringe.jpg"><img src="../image/catalog/earrings.jpg" alt="Runde violette YFU-Ohrringe mit unterschiedlichen Aufhängungen" width="380"></a>
 
-Ich Laser sie in der Regel von beiden Seiten, wobei man nicht beide Seiten gleich machen muss. Ich habe meine von https://www.amazon.de/dp/B0F12G36B5?th=1
+Für ein Paar verwende ich zwei gelochte Aluminiumscheiben (Ø 20 mm) und zwei Ösen. Je nach Vorliebe lassen sich die Scheiben mit Konvertern, Ohrclips oder Ohrhaken kombinieren.
+
+Die Gravurdatei für dieses Motiv ist noch nicht im Repository.
+
+**Material & Zubehör:** [Ohrring-Konverter](https://www.amazon.de/dp/B0BMV1DXK1?th=1) · [Ohrclips](https://www.amazon.de/dp/B0BZCK19H6?th=1) · [Ohrhaken](https://www.amazon.de/dp/B09FSR65S3)
+
+<a name="aluminum-bottle-opener"></a>
+
+### Aluminium-Flaschenöffner
+
+<a href="../image/ALU-Flaschen%C3%B6ffner.jpg"><img src="../image/catalog/aluminum-bottle-opener.jpg" alt="Zwei violette Flaschenöffner aus Aluminium mit Schlüsselringen" width="380"></a>
+
+Kleine violette Metallöffner am Schlüsselring. Graviert wird die sichtbare Fläche des fertigen Rohlings. Eine Druckschablone für die Gravur liegt im Ordner „nützliches“.
+
+Die Gravurdatei für dieses Motiv ist noch nicht im Repository.
+
+**Dateien & Vorlagen:** [Gravurplatte für Flaschenöffner (.3mf)](../n%C3%BCtzliches/Flaschen%C3%B6fner%20Gravurplatte.3mf)
+
+**Material & Zubehör:** [Rohlinge](https://de.aliexpress.com/item/1005006533602424.html)
+
+<a name="folding-fan"></a>
+<a name="fächer"></a>
+
+### Handfächer
+
+<a href="../image/faecher.jpg"><img src="../image/catalog/folding-fan.jpg" alt="Zwei violette Handfächer mit Holzstreben" width="380"></a>
+
+Die Idee kam im heißen Sommer 2026: violette Klappfächer für warme Treffen. Das Foto zeigt die fertigen Fächer.
+
+Die Gravurdatei für dieses Motiv ist noch nicht im Repository.
+
+**Material & Zubehör:** [Fächer als Rohlinge](https://de.aliexpress.com/item/1005008761447835.html)
+
+<a name="slate-coaster"></a>
+
+### Schiefer-Untersetzer
+
+<a href="../image/SchieferUntersetzer.jpg"><img src="../image/catalog/slate-coaster.jpg" alt="Runder dunkler Schiefer-Untersetzer mit heller YFU-Gravur" width="380"></a>
+
+Der dunkle Schiefer bildet einen Kontrast zum hellen Schriftzug – ganz ohne violette Oberfläche. Die verlinkte LightBurn-Datei ist der Ausgangspunkt für das Motiv.
+
+**Dateien & Vorlagen:** [LightBurn-Projekt](Steinuntersetzer.lbrn2)
+
+**Material & Zubehör:** [Schiefer-Rohlinge](https://www.amazon.de/dp/B0943ZN7SN?th=1)
+
+<a name="cork-coaster"></a>
+<a name="korkuntersetzer"></a>
+
+### Korkuntersetzer
+
+<a href="../image/KorkUntersetzer.jpg"><img src="../image/catalog/cork-coaster.jpg" alt="Runder Korkuntersetzer mit dunkel graviertem YFU-Schriftzug" width="380"></a>
+
+Eine preiswerte Variante mit einem dunklen Motiv auf natürlichem Kork. Ich graviere meist beide Seiten; sie müssen nicht dasselbe Motiv zeigen.
+
+**Dateien & Vorlagen:** [LightBurn-Projekt](Korkuntersetzer.lbrn2)
+
+**Material & Zubehör:** [Kork-Rohlinge](https://www.amazon.de/dp/B0F12G36B5?th=1)
+
+<a name="aluminum-pendants"></a>
+<a name="aluminiumanhänger"></a>
+
+### Aluminium-Anhänger
+
+<a href="../image/MetallAnh%C3%A4nger.jpg"><img src="../image/catalog/aluminum-pendants.jpg" alt="Zwei runde violette Metallanhänger mit Ketten und YFU-Gravur" width="380"></a>
+
+**Dokumentation offen:** Rohling, Maße und Gravurdatei ergänzen.
+
+<a name="usb-drive"></a>
+
+### USB-Stick
+
+<a href="../image/usb-stick.jpg"><img src="../image/catalog/usb-drive.jpg" alt="USB-Stick mit rundem YFU-Motiv" width="380"></a>
+
+**Dokumentation offen:** Modell, Gehäusematerial und verwendete Gravurdatei ergänzen.
+
+<a name="gift-tag"></a>
+
+### Geschenkanhänger
+
+**Dokumentation offen:** Foto, Rohling und Maße ergänzen.
+
+**Dateien & Vorlagen:** [LightBurn-Projekt](Geschenkanh%C3%A4nger.lbrn2)
+
+<a name="engraved-luggage-tag"></a>
+
+### Gravierter Kofferanhänger
+
+**Dokumentation offen:** Foto und Angaben zum Rohling und zur Ausrichtung von Vorder- und Rückseite ergänzen.
+
+**Dateien & Vorlagen:** [Vorderseite (LightBurn)](Kofferabh%C3%A4nger%20Vorne.lbrn2) · [Rückseite (LightBurn)](Kofferabh%C3%A4nger%20Hinten.lbrn2)
+
+<a name="engraved-bricks"></a>
+
+### Gravierte LEGO®-Steine
+
+**Dokumentation offen:** Fotos, Steinformate und die Eignung des Materials für den verwendeten Laser dokumentieren.
+
+**Dateien & Vorlagen:** [LightBurn-Projekt: Standard](Lego-Stein.lbrn2) · [LightBurn-Projekt: Mini](Lego-Stein-Mini.lbrn2)
+
+<a name="engraved-cart-release"></a>
+
+### Gravierter Einkaufswagenöffner
+
+**Dokumentation offen:** Foto und Angaben zum verwendeten Rohling sowie zur Positionierung ergänzen.
+
+**Dateien & Vorlagen:** [LightBurn-Projekt](Einkaufswagen%C3%96ffner.lbrn2)
+
+[Zur Projektübersicht](#overview) · [Zum 3D-Druck](../3d-print/README.md)
