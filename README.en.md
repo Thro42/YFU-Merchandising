@@ -6,7 +6,9 @@
 
 <img src="image/catalog/cover.jpg" alt="A printed YFU sofa, a purple light-up logo lamp and an engraved wooden keyring" width="960">
 
-A luggage tag for your next trip, a miniature sofa for the info table, or an engraved keyring: this is my collection of DIY projects inspired by Youth For Understanding (YFU). It began with a few 3D prints during the pandemic. Stickers and laser engravings came later. I hope you find something to make for your next get-together.
+A luggage tag for your next trip, a miniature sofa for the info table, or an engraved keyring: this is my collection of DIY projects inspired by Youth For Understanding (YFU). It began with a few 3D prints during the pandemic. Stickers and laser engravings came later.
+
+**These projects are here for you to make yourself.** In a volunteer community, a small handmade gift can mean a lot: a keepsake from a get-together or a thank-you for someone who lent a hand.
 
 ## What would you like to make?
 
@@ -21,6 +23,10 @@ A luggage tag for your next trip, a miniature sofa for the info table, or an eng
 ## Behind the projects
 
 I originally designed many of these objects in Fusion 360 and now work with [SolidCraft](https://solidcraft.io/). Some CAD files were converted, and not every conversion fully captures the original design. [Photo from the collection](image/sammlung.jpg).
+
+## Ideas and feedback
+
+Is there something you’d like to see in the collection? Have an idea for a new version, or did you notice something while making one of the projects? I’d love to hear from you. Feel free to [open an issue on GitHub](https://github.com/Thro42/YFU-Merchandising/issues/new).
 
 ## About this fan project
 

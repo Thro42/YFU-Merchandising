@@ -6,7 +6,9 @@ Deutsch · [English](README.en.md) · [Português (Brasil)](README.pt-BR.md)
 
 <img src="image/catalog/cover.jpg" alt="Gedrucktes YFU-Sofa, violett leuchtende Logolampe und gravierter Holzanhänger" width="960">
 
-Ein Kofferanhänger für die nächste Reise, ein Mini-Sofa für den Infotisch oder ein gravierter Schlüsselanhänger: Hier sammle ich DIY-Projekte rund um Youth For Understanding (YFU). Die Sammlung begann während der Pandemie mit ein paar 3D-Drucken. Später kamen Aufkleber und Lasergravuren dazu. Vielleicht ist etwas für euer nächstes Treffen dabei.
+Ein Kofferanhänger für die nächste Reise, ein Mini-Sofa für den Infotisch oder ein gravierter Schlüsselanhänger: Hier sammle ich DIY-Projekte rund um Youth For Understanding (YFU). Die Sammlung begann während der Pandemie mit ein paar 3D-Drucken. Später kamen Aufkleber und Lasergravuren dazu.
+
+**Die Projekte sind ausdrücklich zum Nachbauen gedacht.** Gerade im Ehrenamt kann ein selbstgemachtes Mitbringsel viel bedeuten: als kleine Erinnerung an ein gemeinsames Treffen oder als Dankeschön für jemanden, der mit angepackt hat.
 
 ## Was möchtest du machen?
 
@@ -21,6 +23,10 @@ Einträge mit **Dokumentation offen** sind bereits im Katalog; fehlende Angaben 
 ## Hinter den Projekten
 
 Ich habe viele der Entwürfe ursprünglich in Fusion 360 erstellt und arbeite inzwischen mit [SolidCraft](https://solidcraft.io/). Einige CAD-Dateien wurden konvertiert; nicht jede Konvertierung bildet den ursprünglichen Entwurf vollständig ab. [Foto aus der Sammlung](image/sammlung.jpg).
+
+## Ideen und Rückmeldungen
+
+Fehlt euch ein Objekt, habt ihr eine Idee für eine Variante oder ist euch beim Nachbauen etwas aufgefallen? Ich freue mich über eure Anregungen. Dafür könnt ihr gerne [ein Issue auf GitHub eröffnen](https://github.com/Thro42/YFU-Merchandising/issues/new).
 
 ## Hinweis zum Fanprojekt
 

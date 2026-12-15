@@ -6,7 +6,9 @@
 
 <img src="image/catalog/cover.jpg" alt="Sofá impresso da YFU, luminária roxa acesa e chaveiro de madeira gravado" width="960">
 
-Uma etiqueta para a próxima viagem, um sofá em miniatura para a mesa de informações ou um chaveiro gravado: aqui reúno projetos de faça você mesmo inspirados na Youth For Understanding (YFU). Comecei com algumas impressões 3D durante a pandemia. Depois vieram os adesivos e as gravações a laser. Quem sabe você não encontra algo para fazer para o próximo encontro?
+Uma etiqueta para a próxima viagem, um sofá em miniatura para a mesa de informações ou um chaveiro gravado: aqui reúno projetos para fazer em casa, inspirados na Youth For Understanding (YFU). Comecei com algumas impressões 3D durante a pandemia. Depois vieram os adesivos e as gravações a laser.
+
+**A ideia é que você use os arquivos para fazer suas próprias peças.** No trabalho voluntário, uma lembrancinha feita por você pode significar muito: para guardar de recordação de um encontro ou para agradecer a alguém que deu uma força.
 
 ## O que você quer fazer?
 
@@ -21,6 +23,10 @@ Uma etiqueta para a próxima viagem, um sofá em miniatura para a mesa de inform
 ## Por trás dos projetos
 
 Criei muitos dos objetos no Fusion 360 e hoje trabalho com o [SolidCraft](https://solidcraft.io/). Alguns arquivos CAD foram convertidos, e nem toda conversão preserva por completo o projeto original. [Foto da coleção](image/sammlung.jpg).
+
+## Ideias e sugestões
+
+Sentiu falta de algum item, pensou em uma nova versão ou percebeu algo que pode melhorar ao fazer uma das peças? Vou adorar saber. Fique à vontade para [abrir uma issue no GitHub](https://github.com/Thro42/YFU-Merchandising/issues/new).
 
 ## Sobre este projeto de fã
 
