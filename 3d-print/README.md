@@ -1,11 +1,16 @@
 # 3D-Druck
 
-Ich derzeit einen ELEGOO Centauri Carbon als 3D Drucker. Aus diesem Grund sind meine Objekte Einfarbig gestaltet. Überwiegend drucke ich die Objekte in PLA, aber bei Bedarf könnt ihr sicher auch andere Materialien verwenden. Als Slicer nutze ich Orca Slicer.
+Ich derzeit zwei 3D-Drucker. Einen ELEGOO Centauri Carbon und einen Snapmaker U1.
+Angefangen bin ich dieses Projekt mit dem ELEGOO, so dass am anfang nur einfarbige Objekte entstanden sind. Inzwichen eintwerfe ich die Modelle auch zwei Farbig. Wenn im Text nur das Lila Modell erwähnt wird, schaut nach ab bei den Dateinen nicht doch einen xxx2Farben.3mf dabei ist.
+
+## Filamente
+Überwiegend drucke ich die Objekte in PLA, aber bei Bedarf könnt ihr sicher auch andere Materialien verwenden. Als Slicer nutze ich Orca Slicer.
 Ich nutze folgende Filamente:
 
 | Branding                         | Link                                      |
 |:-------------------------------- |:-----------------------------------------:|
 | DEEPLEE PLA+ in Lila             | https://www.amazon.de/dp/B0DKP1FMYD?th=1  |
+| DEEPLEE PLA+ in Weiss            | https://www.amazon.de/dp/B0DCJS2F3F?th=1  |
 | Elegoo PLA+ Translucent, 1,75 mm | https://www.amazon.de/dp/B0CD7BS7B1/?th=1 |
 | eSUN ABS+ Schwartz 1.75mm        | https://www.amazon.de/dp/B07FQ2JLJG?th=1  |
 
@@ -28,6 +33,8 @@ Im laufe der Zeit sind einige Objekte entstanden. Hier eine entsprechende Liste 
 | [Schmick-Spiegel](#schmick-spiegel)       | [YFU-SpiegelDose.3mf](YFU-SpiegelDose.3mf)                          |
 | [Groser Bausetein](#groser-bausetein)     | [Duplo-Stein.3mf](Duplo-Stein.3mf)                                  |
 | [Untersetzer](#untersetzer)               | [Untersetzer.3mf](Untersetzer.3mf),[Schriftzug.3mf](Schriftzug.3mf) |
+| [KofKofferanhänger](#kofferanhänger)                     | [Kofferanhänger.3mf](Kofferanhänger.3mf)            |
+
 
 ## YFU-Sofa
 
@@ -139,6 +146,6 @@ Der Untersetzer besteht aus zwei Teilen die nach dem Druck zusamengeklebt werden
 
 ## Kofferanhänger
 
-Der Kofferanhänger passt zu YFU, schon weil die Gastkinder reisen müssen. Sicherlich könne man hier verschidene Call-Outs darauf bringen.
+Der Kofferanhänger passt zu YFU, schon weil die Gastkinder reisen müssen. Sicherlich könne man hier verschidene Call-Outs darauf bringen. Er besteht aus zwei Teilen die nach dem Druck zusammengeschoben werden.
 
 <img src="..\image\Kofferanhaenger.jpg" style="height:200px;">

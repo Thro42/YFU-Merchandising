@@ -13,10 +13,13 @@ Hier möchte ich die Projekte vorstellen und andere inspirieren YFU  Merchandis
 
 <img src="image/sammlung.jpg" style="width:800px;">
 
-Ich habe die Objekte der jeweiligen Technik zu geordnet. Ich habe immer alle nötihen dateien verknüpft, so könnt ihr sie selber nachbauen.
+Ich habe die Objekte der jeweiligen Technik zu geordnet. Ich habe immer alle nötigen dateien verknüpft, so könnt ihr sie selber nachbauen.
 
 ## 3D-Druck
 [hier](3d-print) findet ihr verschiden 3d-Druck Projekte. 
 
 ## Laser Gravur
 [hier](gravur) findet ihr verschiden Laser Gravur Projekte. 
+
+## CAD Dateien
+Bis vor kurtzem habe ich noch "Fusion 360" für das entwerfen der Objekte genutzt. Inzwischen nutze ich das freie [SolidCraft](https://solidcraft.io/). Mein "Fusion 360" Objekte habe ich mittels Script konvertiert, aber ich werde einige der Objekte in SolidCraft nachbauen weil die Konvertierung mir nicht immer gefällt. Alle CAD Sourcen findet ihrt im Ordner [cad](cad).
